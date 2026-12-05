@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#F5F5F0"/>
+<rect y="600" width="1200" height="30" fill="#152377"/>
+<path transform="translate(240 290) scale(4.031) translate(-63.5625 -151.05)" fill-rule="evenodd" fill="#CAA84B" d="M 63.5625 155.773438 C 60.957031 155.773438 58.847656 153.65625 58.847656 151.050781 C 58.847656 148.445312 60.957031 146.335938 63.5625 146.335938 C 66.167969 146.335938 68.285156 148.445312 68.285156 151.050781 C 68.285156 153.65625 66.167969 155.773438 63.5625 155.773438 M 69.613281 152.566406 L 93.804688 140.972656 L 68.105469 147.023438 L 79.691406 124.84375 L 67.09375 145 L 63.5625 118.789062 L 60.039062 145 L 47.433594 124.84375 L 59.027344 147.023438 L 33.324219 140.972656 L 57.519531 152.566406 L 33.324219 161.128906 L 59.027344 155.085938 L 47.433594 177.257812 L 60.039062 157.101562 L 63.5625 183.308594 L 67.09375 157.101562 L 79.691406 177.257812 L 68.105469 155.085938 L 93.804688 161.128906 Z M 69.613281 152.566406"/>
+<text x="420" y="300" font-family="Cormorant Garamond" font-weight="400" font-size="168" letter-spacing="10" fill="#152377">SIRIUS</text>
+<text x="426" y="372" font-family="Barlow Condensed" font-weight="300" font-size="44" letter-spacing="17" fill="#152377">EXTERIOR CLEANING</text>
+<rect x="426" y="410" width="90" height="4" fill="#CAA84B"/>
+<text x="426" y="470" font-family="Barlow Condensed" font-weight="300" font-size="38" letter-spacing="1" fill="#3a4580">Cabins, lake homes &amp; second homes near Nashville</text>
+</svg>
