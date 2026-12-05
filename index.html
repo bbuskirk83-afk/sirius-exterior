@@ -370,7 +370,8 @@ put(0,360,552,18,false);put(580,710,530,6,true);put(900,1030,540,6,true);put(105
 document.getElementById("trees").innerHTML=tr;
 
 const f=document.getElementById("f");
-f.addEventListener("submit",e=>{e.preventDefault();f.querySelector(".done")?.remove();const d=document.createElement("div");d.className="done";const need=["q-name","q-phone","q-addr"].filter(id=>!document.getElementById(id).value.trim());d.textContent=need.length?"Please add your name, phone and the property address so we can quote it.":"Preview only: this form isn't connected yet. Once it's live, requests will go straight to our team.";f.appendChild(d)});
+const LEAD_TO="billy@siriuswindows.com",v=id=>document.getElementById(id).value.trim();
+f.addEventListener("submit",async e=>{e.preventDefault();f.querySelector(".done")?.remove();const d=document.createElement("div");d.className="done";f.appendChild(d);const need=["q-name","q-phone","q-addr"].filter(id=>!v(id));if(need.length){d.textContent="Please add your name, phone and the property address so we can quote it.";return}const b=f.querySelector("button");b.disabled=true;d.textContent="Sending...";const data={_subject:"New TN quote request - "+v("q-name"),_template:"table",_captcha:"false",Name:v("q-name"),Phone:v("q-phone"),Email:v("q-email"),"Property address":v("q-addr"),Area:v("q-area"),"Size of home":v("q-size"),"When":v("q-when"),Notes:v("q-notes"),Source:"siriusexterior TN website"};if(data.Email)data._replyto=data.Email;try{const r=await fetch("https://formsubmit.co/ajax/"+LEAD_TO,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)==="false")throw 0;d.textContent="Thanks! We got your request and will text or call you, usually the same day.";f.reset()}catch(_){d.textContent="Sorry, that didn't go through. Please call or text us instead.";}finally{b.disabled=false}});
 }
 </script>
 </body>
