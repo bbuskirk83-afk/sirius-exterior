@@ -22,5 +22,5 @@
 Nashville, Franklin and Leiper's Fork; Center Hill Lake (Smithville, Sparta); Tims Ford Lake (Winchester, Tullahoma); Monteagle and Sewanee; Kentucky Lake (Paris Landing, Buchanan); Fall Creek Falls (Spencer, Pikeville); Crossville and Fairfield Glade; Dale Hollow Lake (Byrdstown, Celina). Other locations within about two hours of Nashville on request.
 
 ## Pages
-- [Home](https://bbuskirk83-afk.github.io/sirius-exterior/): overview, service areas, FAQ, quote form
-- [Services](https://bbuskirk83-afk.github.io/sirius-exterior/services.html): each service in detail, booking single services vs the bundle
+- [Home](https://siriusexterior.com/): overview, service areas, FAQ, quote form
+- [Services](https://siriusexterior.com/services.html): each service in detail, booking single services vs the bundle
