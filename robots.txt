@@ -21,4 +21,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://bbuskirk83-afk.github.io/sirius-exterior/sitemap.xml
+Sitemap: https://siriusexterior.com/sitemap.xml
