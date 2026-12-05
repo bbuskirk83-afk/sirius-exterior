@@ -1,0 +1,26 @@
+# Sirius Exterior Cleaning
+
+> Family-run exterior cleaning company based in Nashville, Tennessee. Window cleaning, screen cleaning, gutter cleaning, pressure washing and solar panel cleaning for cabins, lake homes, second homes and larger homes within about two hours of Nashville. Services are available as a bundle or individually. Owners do not need to be present.
+
+- Phone (call or text): (615) 492-1901
+- Email: billy@siriuswindows.com
+- Based in: Nashville, TN 37221 (service-area business; we come to you)
+- Legal entity: Sirius Window Cleaning LLC (Utah LLC registered in Tennessee)
+- Free estimates: yes, quoted before anything is scheduled
+- Contracts: none; book once or every season
+
+## Services
+- Exterior cleaning bundle: windows, screens, gutters and pressure washing in one visit at one price
+- Window cleaning (exterior; interior can be added), bookable on its own
+- Screen cleaning, bookable on its own
+- Gutter cleaning and downspout flushing, bookable on its own
+- Pressure washing of decks, porches, patios, walkways, driveways and entries, bookable on its own
+- Solar panel cleaning with purified water, bookable on its own
+- Interior window cleaning, added to any visit
+
+## Service areas
+Nashville, Franklin and Leiper's Fork; Center Hill Lake (Smithville, Sparta); Tims Ford Lake (Winchester, Tullahoma); Monteagle and Sewanee; Kentucky Lake (Paris Landing, Buchanan); Fall Creek Falls (Spencer, Pikeville); Crossville and Fairfield Glade; Dale Hollow Lake (Byrdstown, Celina). Other locations within about two hours of Nashville on request.
+
+## Pages
+- [Home](https://bbuskirk83-afk.github.io/sirius-exterior/): overview, service areas, FAQ, quote form
+- [Services](https://bbuskirk83-afk.github.io/sirius-exterior/services.html): each service in detail, booking single services vs the bundle
