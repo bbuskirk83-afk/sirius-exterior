@@ -1,0 +1,32 @@
+name: Build share image
+on:
+  push:
+    paths:
+      - og.svg
+      - .github/workflows/og.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install renderer and brand fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin fontconfig
+          mkdir -p ~/.fonts
+          curl -fsSL -o ~/.fonts/CormorantGaramond.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/CormorantGaramond%5Bwght%5D.ttf"
+          curl -fsSL -o ~/.fonts/BarlowCondensed-Light.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Light.ttf"
+          fc-cache -f
+          fc-list | grep -iE "cormorant|barlow"
+      - name: Render og.png
+        run: rsvg-convert -w 1200 -h 630 og.svg -o og.png
+      - name: Commit image
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add og.png
+          git diff --cached --quiet || git commit -m "Render share image"
+          git push
